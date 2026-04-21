@@ -1,0 +1,4 @@
+Medicacion 1.2.2
+versionCode: 6
+APK: Medicacion-1.2.2.apk
+Build: 2026-04-21 (ruta de trabajo: C:\CT\CHEMIST_TIME)

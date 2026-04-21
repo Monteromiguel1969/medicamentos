@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Medicacion",
+    "slug": "medicacion",
+    "version": "1.2.2",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "mode": "production"
+        }
+      ],
+      "expo-asset"
+    ],
+    "android": {
+      "package": "com.chemisttime"
+    }
+  }
+}
